@@ -1,7 +1,13 @@
 {
   "symbol": "GOOG",
-  "lastUpdate": "2026-12-07",
+  "lastUpdate": "2026-12-14",
   "history": [
+    {
+      "exDividendDate": "2026-12-07",
+      "paymentDate": null,
+      "amount": 0.22,
+      "currency": "USD"
+    },
     {
       "exDividendDate": "2026-09-04",
       "paymentDate": null,
@@ -63,13 +69,5 @@
       "currency": "USD"
     }
   ],
-  "upcoming": [
-    {
-      "exDividendDate": "2026-12-07",
-      "paymentDate": null,
-      "amount": null,
-      "currency": "USD",
-      "estimated": true
-    }
-  ]
+  "upcoming": []
 }
