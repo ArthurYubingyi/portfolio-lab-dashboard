@@ -1,8 +1,8 @@
 {
   "symbol": "09988.HK",
-  "lastUpdate": "2026-12-07",
+  "lastUpdate": "2026-12-14",
   "current": {
-    "pe": 12.37,
+    "pe": 12.46,
     "pb": null,
     "ps": null,
     "dividendYield": null,
@@ -10,18 +10,18 @@
   },
   "history5y": {
     "pe": {
-      "min": 9.24,
+      "min": 9.26,
       "max": 164.87,
-      "median": 22.61,
-      "currentPercentile": 2.5
+      "median": 22.68,
+      "currentPercentile": 2.4
     }
   },
   "history10y": {
     "pe": {
-      "min": 9.24,
+      "min": 9.26,
       "max": 164.87,
-      "median": 22.61,
-      "currentPercentile": 2.5
+      "median": 22.68,
+      "currentPercentile": 2.4
     }
   },
   "source": "akshare-baidu",

@@ -1,38 +1,38 @@
 {
   "symbol": "NVDA",
-  "lastUpdate": "2026-12-07",
+  "lastUpdate": "2026-12-14",
   "current": {
-    "pe": 14.91,
-    "pb": 12.55,
-    "ps": 9.26,
-    "dividendYield": 0.72,
-    "peg": 0.17
+    "pe": 13.52,
+    "pb": 11.36,
+    "ps": 8.35,
+    "dividendYield": 0.78,
+    "peg": 0.14
   },
   "history5y": {
     "pe": {
-      "min": 8.95,
-      "max": 22.36,
-      "median": 14.91,
+      "min": 8.11,
+      "max": 20.28,
+      "median": 13.52,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 7.53,
-      "max": 17.57,
-      "median": 12.55,
+      "min": 6.82,
+      "max": 15.9,
+      "median": 11.36,
       "currentPercentile": 50.0
     }
   },
   "history10y": {
     "pe": {
-      "min": 8.95,
-      "max": 22.36,
-      "median": 14.91,
+      "min": 8.11,
+      "max": 20.28,
+      "median": 13.52,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 7.53,
-      "max": 17.57,
-      "median": 12.55,
+      "min": 6.82,
+      "max": 15.9,
+      "median": 11.36,
       "currentPercentile": 50.0
     }
   },
