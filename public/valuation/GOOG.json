@@ -1,38 +1,38 @@
 {
   "symbol": "GOOG",
-  "lastUpdate": "2026-12-14",
+  "lastUpdate": "2026-12-21",
   "current": {
-    "pe": 13.86,
-    "pb": 4.95,
-    "ps": 6.93,
-    "dividendYield": 0.33,
-    "peg": 0.46
+    "pe": 14.38,
+    "pb": 5.19,
+    "ps": 7.27,
+    "dividendYield": 0.32,
+    "peg": 0.48
   },
   "history5y": {
     "pe": {
-      "min": 8.32,
-      "max": 20.79,
-      "median": 13.86,
+      "min": 8.63,
+      "max": 21.56,
+      "median": 14.38,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 2.97,
-      "max": 6.93,
-      "median": 4.95,
+      "min": 3.12,
+      "max": 7.27,
+      "median": 5.19,
       "currentPercentile": 50.0
     }
   },
   "history10y": {
     "pe": {
-      "min": 8.32,
-      "max": 20.79,
-      "median": 13.86,
+      "min": 8.63,
+      "max": 21.56,
+      "median": 14.38,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 2.97,
-      "max": 6.93,
-      "median": 4.95,
+      "min": 3.12,
+      "max": 7.27,
+      "median": 5.19,
       "currentPercentile": 50.0
     }
   },

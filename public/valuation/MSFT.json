@@ -1,38 +1,38 @@
 {
   "symbol": "MSFT",
-  "lastUpdate": "2026-12-14",
+  "lastUpdate": "2026-12-21",
   "current": {
-    "pe": 22.56,
-    "pb": 6.82,
-    "ps": 9.27,
+    "pe": 23.6,
+    "pb": 7.14,
+    "ps": 9.69,
     "dividendYield": 0.89,
     "peg": 1.39
   },
   "history5y": {
     "pe": {
-      "min": 13.54,
-      "max": 33.85,
-      "median": 22.56,
+      "min": 14.16,
+      "max": 35.4,
+      "median": 23.6,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 4.09,
-      "max": 9.55,
-      "median": 6.82,
+      "min": 4.28,
+      "max": 9.99,
+      "median": 7.14,
       "currentPercentile": 50.0
     }
   },
   "history10y": {
     "pe": {
-      "min": 13.54,
-      "max": 33.85,
-      "median": 22.56,
+      "min": 14.16,
+      "max": 35.4,
+      "median": 23.6,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 4.09,
-      "max": 9.55,
-      "median": 6.82,
+      "min": 4.28,
+      "max": 9.99,
+      "median": 7.14,
       "currentPercentile": 50.0
     }
   },

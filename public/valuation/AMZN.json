@@ -1,38 +1,38 @@
 {
   "symbol": "AMZN",
-  "lastUpdate": "2026-12-14",
+  "lastUpdate": "2026-12-21",
   "current": {
-    "pe": 20.24,
-    "pb": 4.48,
-    "ps": 3.45,
+    "pe": 21.37,
+    "pb": 4.66,
+    "ps": 3.58,
     "dividendYield": null,
-    "peg": 0.55
+    "peg": 0.57
   },
   "history5y": {
     "pe": {
-      "min": 12.14,
-      "max": 30.36,
-      "median": 20.24,
+      "min": 12.82,
+      "max": 32.06,
+      "median": 21.37,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 2.69,
-      "max": 6.28,
-      "median": 4.48,
+      "min": 2.79,
+      "max": 6.52,
+      "median": 4.66,
       "currentPercentile": 50.0
     }
   },
   "history10y": {
     "pe": {
-      "min": 12.14,
-      "max": 30.36,
-      "median": 20.24,
+      "min": 12.82,
+      "max": 32.06,
+      "median": 21.37,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 2.69,
-      "max": 6.28,
-      "median": 4.48,
+      "min": 2.79,
+      "max": 6.52,
+      "median": 4.66,
       "currentPercentile": 50.0
     }
   },

@@ -1,8 +1,8 @@
 {
   "symbol": "00700.HK",
-  "lastUpdate": "2026-12-14",
+  "lastUpdate": "2026-12-21",
   "current": {
-    "pe": 11.61,
+    "pe": 11.28,
     "pb": null,
     "ps": null,
     "dividendYield": null,
@@ -10,18 +10,18 @@
   },
   "history5y": {
     "pe": {
-      "min": 9.35,
-      "max": 95.08,
-      "median": 36.13,
-      "currentPercentile": 0.6
+      "min": 10.31,
+      "max": 94.04,
+      "median": 36.04,
+      "currentPercentile": 0.5
     }
   },
   "history10y": {
     "pe": {
-      "min": 9.35,
-      "max": 95.08,
-      "median": 36.13,
-      "currentPercentile": 0.6
+      "min": 10.31,
+      "max": 94.04,
+      "median": 36.04,
+      "currentPercentile": 0.5
     }
   },
   "source": "akshare-baidu",
