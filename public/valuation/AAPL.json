@@ -1,38 +1,38 @@
 {
   "symbol": "AAPL",
-  "lastUpdate": "2026-12-21",
+  "lastUpdate": "2026-12-28",
   "current": {
-    "pe": 36.59,
-    "pb": 43.79,
-    "ps": 10.25,
-    "dividendYield": 0.33,
-    "peg": 3.71
+    "pe": 38.49,
+    "pb": 44.82,
+    "ps": 10.49,
+    "dividendYield": 0.31,
+    "peg": 3.9
   },
   "history5y": {
     "pe": {
-      "min": 21.96,
-      "max": 54.89,
-      "median": 36.59,
+      "min": 23.1,
+      "max": 57.74,
+      "median": 38.49,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 26.27,
-      "max": 61.31,
-      "median": 43.79,
+      "min": 26.89,
+      "max": 62.74,
+      "median": 44.82,
       "currentPercentile": 50.0
     }
   },
   "history10y": {
     "pe": {
-      "min": 21.96,
-      "max": 54.89,
-      "median": 36.59,
+      "min": 23.1,
+      "max": 57.74,
+      "median": 38.49,
       "currentPercentile": 50.0
     },
     "pb": {
-      "min": 26.27,
-      "max": 61.31,
-      "median": 43.79,
+      "min": 26.89,
+      "max": 62.74,
+      "median": 44.82,
       "currentPercentile": 50.0
     }
   },

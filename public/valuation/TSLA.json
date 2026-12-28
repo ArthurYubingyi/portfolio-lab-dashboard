@@ -1,38 +1,38 @@
 {
   "symbol": "TSLA",
-  "lastUpdate": "2026-12-21",
+  "lastUpdate": "2026-12-28",
   "current": {
-    "pe": 414.03,
-    "pb": 17.41,
-    "ps": 15.01,
+    "pe": 437.24,
+    "pb": 17.42,
+    "ps": 15.02,
     "dividendYield": null,
-    "peg": 37.07
+    "peg": 38.79
   },
   "history5y": {
     "pe": {
-      "min": 248.42,
-      "max": 621.05,
-      "median": 414.03,
+      "min": 262.35,
+      "max": 655.87,
+      "median": 437.24,
       "currentPercentile": 50.0
     },
     "pb": {
       "min": 10.45,
-      "max": 24.38,
-      "median": 17.41,
+      "max": 24.39,
+      "median": 17.42,
       "currentPercentile": 50.0
     }
   },
   "history10y": {
     "pe": {
-      "min": 248.42,
-      "max": 621.05,
-      "median": 414.03,
+      "min": 262.35,
+      "max": 655.87,
+      "median": 437.24,
       "currentPercentile": 50.0
     },
     "pb": {
       "min": 10.45,
-      "max": 24.38,
-      "median": 17.41,
+      "max": 24.39,
+      "median": 17.42,
       "currentPercentile": 50.0
     }
   },
